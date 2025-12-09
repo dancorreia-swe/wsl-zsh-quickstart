@@ -3,6 +3,13 @@
 Guia e tutorial para a utilização do Linux dentro do ambiente Windows com plugins e funcionalidades visando a melhor experiência para desenvolvimento.
 ![banner-stack-linux](/assets/wslstack-whitestroke.png)
 
+## ⚡ Antes de começar
+
+**Quer algo mais simples?** Considere o [Fish Shell](https://fishshell.com/). Ele oferece autocomplete inteligente, syntax highlighting e uma experiência moderna sem precisar instalar plugins ou configurar nada (além de ser mais rápido). É minha recomendação principal para quem quer produtividade imediata.
+
+Este guia cobre o setup ZSH + Oh My Zsh + Powerlevel10k, que é mais popular e oferece maior flexibilidade de customização, mas exige mais configuração.
+
+
 ## Sumário
 
 - [Recomendações Iniciais](#recomendações-iniciais)
